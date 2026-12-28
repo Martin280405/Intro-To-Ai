@@ -63,6 +63,17 @@ Rules we follow:
 | Linear regression | 107.45 | 61.63 | 0.527 |
 | Random forest | 95.42 | 54.82 | 0.627 |
 
+## Clustering findings (training set)
+
+K-means with k = 4 on 8 scaled features, shown in 2D with PCA (about 44% of variance explained). The silhouette score is about 0.16, so the clusters overlap.
+
+| Cluster | Description | Listings | Median price ($) |
+|---|---|---|---|
+| 0 | Larger homes | 8,989 | 330 |
+| 1 | Smaller homes, low location score | 1,591 | 135 |
+| 2 | Smaller homes, high availability | 17,531 | 143 |
+| 3 | Smaller homes, low availability | 13,700 | 143 |
+
 ## Contributors
 
 Yassin Tabibi, Martin Metodiev, Zayd Motiwala, Eren Erguvan. Each person commits their own work under their own GitHub account.
