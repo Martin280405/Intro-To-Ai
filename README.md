@@ -24,6 +24,7 @@ Both data files are listed in `.gitignore` so they are never committed.
 | 4 | `04_nn_baseline_and_tuning.ipynb` | Neural network baseline and controlled tuning (3 seeds), saves to `nn_review_outputs/` |
 | 5 | `05_nn_validation_and_error_analysis.ipynb` | Compares the network with the baselines and analyses its errors (run 04 first) |
 | 6 | `06_robustness.ipynb` | Seed, re-split and cross-validation stability, learning curve, noise test, random forest tuning; saves to `robustness_outputs/` |
+| 7 | `07_clustering.ipynb` | K-means clustering and PCA on the training set, with a price comparison across clusters |
 
 Requires Python 3.11 with pandas, numpy, scikit-learn, matplotlib and Jupyter. TensorFlow/Keras is needed for notebooks 04 and 05.
 
