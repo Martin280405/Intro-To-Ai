@@ -1,0 +1,7 @@
+,,MAE,MAE,RMSE,RMSE,R2,R2,R2_log,R2_log
+,,mean,std,mean,std,mean,std,mean,std
+model,split,,,,,,,,
+forest,host-grouped,55.751,3.945,94.48,7.221,0.646,0.028,0.754,0.011
+forest,random,50.442,0.818,87.358,2.364,0.702,0.01,0.799,0.006
+linear,host-grouped,65.411,11.583,113.528,28.354,0.478,0.233,0.699,0.035
+linear,random,60.88,0.945,101.917,3.071,0.594,0.016,0.727,0.007
